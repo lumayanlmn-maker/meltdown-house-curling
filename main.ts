@@ -1,6 +1,6 @@
-// Meltdown House hand-in (Node 22, standard library only): copy game/ and
-// screenshots/ beside this file into /output, then write dossier.json
-// with the vendored make.fun library. Locally:
+// Meltdown House hand-in (Node 22, standard library only): the house
+// melts every end; copy game/ and screenshots/ beside this file into
+// /output, then write dossier.json with the vendored make.fun library.
 //   mkdir -p out && MAKEFUN_OUTPUT_DIR=out node main.ts
 import { cpSync, existsSync, mkdirSync, writeFileSync } from 'node:fs';
 import { join } from 'node:path';
@@ -24,7 +24,7 @@ const caps = {
 };
 try {
   writeFileSync(join(out, 'dossier.json'), buildDossier(out, caps));
-  console.log('dossier.json written to', out);
+  console.log('Meltdown House dossier.json written to', out);
 } catch (err) {
   console.error('main.ts: no dossier.json written:', err instanceof Error ? err.message : err);
   process.exitCode = 1;
