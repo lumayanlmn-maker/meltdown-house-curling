@@ -24,7 +24,7 @@ const caps = {
 };
 try {
   writeFileSync(join(out, 'dossier.json'), buildDossier(out, caps));
-  console.log('Meltdown House: dossier.json written to', out);
+  console.log('Meltdown House (revised): dossier.json written to', out);
 } catch (err) {
   console.error('main.ts: no dossier.json written:', err instanceof Error ? err.message : err);
   process.exitCode = 1;
